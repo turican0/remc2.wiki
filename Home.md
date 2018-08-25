@@ -1,7 +1,11 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.04:<br />
+-fixed pallette<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2018-08-25%2016_22_16.png|alt=ver0.04]]
+<br />
 ## 0.03:<br />
 -fixed resolution<br />
-[[https://github.com/turican0/remc2/blob/wikiimg/2018-08-25%2013_33_04-Window.png|alt=ver0.02]]
+[[https://github.com/turican0/remc2/blob/wikiimg/2018-08-25%2013_33_04-Window.png|alt=ver0.03]]
 <br />
 ## 0.02 - first graphics:<br />
 -show first graphics<br />
