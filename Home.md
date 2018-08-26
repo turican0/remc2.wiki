@@ -1,4 +1,6 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.xx:<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/PXFASXhazW.gif|alt=ver0.05]]
 ## 0.05:<br />
 -add primitive console mode<br />
 -repairing fade pallete<br />
