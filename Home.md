@@ -1,7 +1,7 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 ## 0.xx:<br />
-I find best method for read dat/tab sprites:
--i test original code and read code of freesynd project
+I find best method for read dat/tab sprites:<br />
+-i test original code and read code of freesynd project<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/2018-08-28 18_12_02-NotificationsForm.png]]
 [[https://github.com/turican0/remc2/blob/wikiimg/PXFASXhazW.gif]]
 ## 0.05:<br />
