@@ -1,4 +1,8 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.06x:<br />
+-repair showing texts and some multisprites<br />
+remake in left, original in right<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/lzBCNr2r0c.gif]]
 ## 0.06:<br />
 Text frames is works!<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/hMQ8xp82Je.gif]]
