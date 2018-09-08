@@ -1,6 +1,6 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 ## 0.06b:<br />
--something fided<br />
+-something fixed<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/XJpfcu3JLa.gif]]
 ## 0.06a:<br />
 -repair showing texts and some multisprites<br />
