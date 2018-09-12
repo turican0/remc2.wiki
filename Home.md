@@ -1,4 +1,7 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.08:<br />
+-added mouse cursor!<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/aiOmurBhwq.gif]]
 ## 0.07:<br />
 -rendering fixed<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/j3hitabfiC.gif]]
