@@ -1,4 +1,8 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.11:<br />
+-fixed text rendering<br />
+-can play all intro<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/kOx5dXyD7P.gif]]
 ## 0.10:<br />
 -fixed load and save language config<br />
 -can play part of intro<br />
