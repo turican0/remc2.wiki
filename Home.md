@@ -1,6 +1,9 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.12:<br />
+-main menu is fixed<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/CFOLju9Ko7.gif]]
 ## 0.11x:<br />
--main manu with bad pallete and other problems is running<br />
+-main menu with bad pallete and other problems is running<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/2018-09-22%2015_26_31-NotificationsForm.png]]
 ## 0.11:<br />
 -fixed text rendering<br />
