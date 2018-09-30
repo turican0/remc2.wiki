@@ -1,4 +1,10 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.13:<br />
+-fixed language menu<br />
+-fixed change name menu<br />
+-added basic get key routine<br />
+-can exit from game!<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/PDhco6zD3l.gif]]
 ## 0.12:<br />
 -main menu is fixed<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/CFOLju9Ko7.gif]]
