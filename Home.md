@@ -4,7 +4,7 @@
 -added SDL2 support<br />
 -fix any errors, can go to game map<br />
 [devevelopment video 2](https://www.youtube.com/watch?v=5w8r0nF2cng)
-
+[Text about wave resample from 11025 8bit to 16bit 44100](https://github.com/turican0/remc2/wiki/Resampling-sounds-from-8bit-unsigned-11025-to-16bit-signed-44100)
 ## 0.14:<br />
 -can open load menu<br />
 -can open save menu<br />
