@@ -10,7 +10,7 @@ Second subsample=first_low_sample x 0.85 + second_low_sample x 0.15
 Third subsample =first_low_sample x 0.5  + second_low_sample x 0.5
 Four subsample  =first_low_sample x 0.15 + second_low_sample x 0.85
 
-16Bitu hi freq freq: 0 326 1280 2176  2560 3328 5220 6912  7680 7965 8630 9295  9580 9295 9630 7965  7680
+16Bitu hi freq: 0 326 1280 2176  2560 3328 5220 6912  7680 7965 8630 9295  9580 9295 9630 7965  7680
 
 And end step(16Bitu to 16Bits) is sub sample - 32768
 
