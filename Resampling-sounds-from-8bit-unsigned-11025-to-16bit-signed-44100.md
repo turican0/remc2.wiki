@@ -12,6 +12,8 @@ Third subsample =first_low_sample x 0.5  + second_low_sample x 0.5<br/>
 Four subsample  =first_low_sample x 0.15 + second_low_sample x 0.85<br/>
 16Bitu hi freq: 0 326 1280 2176  2560 3328 5220 6912  7680 7965 8630 9295  9580 9295 9630 7965  7680<br/>
 And end step(16Bitu to 16Bits) is sub sample - 32768<br/>
+[[https://github.com/turican0/remc2/blob/wikiimg/2018-10-31%2014_16_13-Microsoft%20Excel%20-%20Sešit1.png]]
+
 
 
 
