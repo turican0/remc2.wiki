@@ -1,4 +1,9 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.16:<br />
+-map menu graphics full fixed!<br />
+-added config<br />
+-added alternative music<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/PQUSs1Fmei.gif]]
 ## 0.15:<br />
 -add sound and music(many and many work with rewrite MSS 3.02)<br />
 -added SDL2 support<br />
