@@ -1,4 +1,10 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+## 0.17:<br />
+-fixed Load, Save, Restart and Exit button in Map Menu<br />
+-add czech translation<br />
+-fix load level initialize<br />
+-begin of fixing game draw pipeline<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/Q80aCh4dJE.gif]]
 ## 0.16:<br />
 -map menu graphics full fixed!<br />
 -added config<br />
