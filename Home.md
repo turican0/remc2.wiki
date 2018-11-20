@@ -1,4 +1,5 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
+[Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 ## 0.17:<br />
 -fixed Load, Save, Restart and Exit button in Map Menu<br />
 -add czech translation<br />
