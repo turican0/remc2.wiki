@@ -9,7 +9,7 @@ Run this code and compare with output from code running in [modified dosbox](htt
 Fix any difference.<br/>
 Steps 3 and 4 are performed simultaneously.<br/>
 **Step 5:**(cca 30% of whoole time)<br/>
-Cleaning,retyping structruse, sortings procedures to files. Without this step can make only 32bit binary version.<br/>
+Cleaning,retyping structures, sortings procedures to files. Without this step can make only 32bit binary version. 64bit have different pointer size(8byte versus 4byte).<br/>
 **Step 6:**<br/>
 Add next resolutions and next improvements of code.<br/>
 
