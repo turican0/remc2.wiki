@@ -6,9 +6,9 @@
 -retyping and fixing hundreds functions<br />
 -fixed first bug from original<br />
 original in dosbox:<br />
-[[https://github.com/turican0/remc2/blob/wikiimg/181202-01.gif]]
+[[https://github.com/turican0/remc2/blob/wikiimg/181202-01.gif]]<br />
 remake:<br />
-[[https://github.com/turican0/remc2/blob/wikiimg/181202-02.gif]]
+[[https://github.com/turican0/remc2/blob/wikiimg/181202-02.gif]]<br />
 ## 0.17:<br />
 -fixed Load, Save, Restart and Exit button in Map Menu<br />
 -add czech translation<br />
