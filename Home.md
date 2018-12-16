@@ -4,7 +4,7 @@
 ## 0.19:<br />
 -fixing many structures<br />
 -first in game graphics<br />
-[[https://github.com/turican0/remc2/blob/wikiimg/2018-12-15 18_51_12-Remake Magic Carpet 2.png]]<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2018-12-16 11_58_32-Kalkulačka.png]]<br />
 ## 0.18:<br />
 -loading level product same data as original<br />
 -retyping and fixing hundreds functions<br />
