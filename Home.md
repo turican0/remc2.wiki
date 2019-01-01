@@ -3,7 +3,7 @@
 <br />
 ## 0.23:<br />
 -fixed textures<br />
-[[https://github.com/turican0/remc2/blob/wikiimg/190101-01.png]<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190101-01.png]]<br />
 ## 0.22:<br />
 -fixed some rendering errors<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/181230-01.png]]<br />
