@@ -1,6 +1,10 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br />
+## 0.25:<br />
+-many fixes hidden in code<br />
+-first frame is same as original!<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190115-01.png]]<br />
 ## 0.24:<br />
 -fixed menu texture<br />
 -fixed minimap<br />
