@@ -1,6 +1,10 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br />
+## 0.31:<br />
+-fixed all key(maybe :)<br />
+-fixed spells fire and posses<br />
+[[https://youtu.be/2g4Ro1ulMvg]]<br />
 ## 0.30:<br />
 -fix in game menu(mostly)<br />
 -can fly over one level<br />
