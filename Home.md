@@ -1,6 +1,10 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br />
+## 0.36:<br />
+-fixed second level of castle<br />
+-!!!can finalize level I!!!(without fireflys now)<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190311-01.gif]]<br />
 ## 0.35:<br />
 -fixed bad rendering(blurr effect)<br />
 -fix many errors<br />
