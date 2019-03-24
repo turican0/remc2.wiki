@@ -1,6 +1,10 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br />
+## 0.39:<br />
+-HI-res fixed<br />
+-fixed carpet position in level menu<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2019-03-24 16_24_21-Remake Magic Carpet 2.png]]<br />
 ## 0.38:<br />
 -First test HI-res<br />
 -finded problems with texts, menus and terrain<br />
