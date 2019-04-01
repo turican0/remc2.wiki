@@ -4,7 +4,7 @@
 I rewriting bytearray to struct entity type_str_0x6E8E.<br />
 This step is very important for better code readability and 64x build version.<br />
 The transcript will last 6-7 weeks, and then I expect many regressions.<br />
-At now(31.9.2019) is rewrite 31300 of 86000 lines.<br />
+At now(1.4.2019) is rewrite 33300 of 114000 lines.<br />
 ## 0.39:<br />
 -HI-res fixed<br />
 -fixed carpet position in level menu<br />
