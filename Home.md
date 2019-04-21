@@ -1,12 +1,14 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
+regressions - game can not run at now - I must analyse whole start game and rewrite next structures<br />
+## --- rewriting main structure complete---<br />
 I rewriting bytearray to struct entity type_str_0x6E8E.<br />
 This step is very important for better code readability and 64x build version.<br />
 The transcript will last 1 weeks, and then I expect many regressions.<br />
 At now(21.4.2019) <br />
-93000 of 114000 lines substructs with 3d axis<br />
-and 93000 of 114000 lines of main structure rewriten.<br />
+114000 of 114000 lines substructs with 3d axis<br />
+and 114000 of 114000 lines of main structure rewriten.<br />
 ## 0.39:<br />
 -HI-res fixed<br />
 -fixed carpet position in level menu<br />
