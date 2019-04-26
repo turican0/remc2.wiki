@@ -2,6 +2,9 @@
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
 regressions - game can not run at now - I must analyse whole start game and rewrite next structures<br />
+Rewriting second structures:<br />
+At now(26.4.2019) <br />
+19000 of 150000 lines<br />
 ## --- rewriting main structure complete---<br />
 I rewriting bytearray to struct entity type_str_0x6E8E.<br />
 This step is very important for better code readability and 64x build version.<br />
