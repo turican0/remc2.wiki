@@ -2,6 +2,7 @@
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
 regressions - game can not run at now - I must analyse whole start game and rewrite next structures<br />
+<br />
 Rewriting second structures:<br />
 At now(26.4.2019) <br />
 23000 of 150000 lines<br />
