@@ -5,7 +5,7 @@ regressions - game can not run at now - I must analyse whole start game and rewr
 <br />
 ## --- rewriting second structure complete---<br />
 Rewriting second structures:<br />
-At now(08.05.2019) <br />
+At now(09.05.2019) <br />
 150000 of 150000 lines<br />
 ## --- rewriting main structure complete---<br />
 I rewriting bytearray to struct entity type_str_0x6E8E.<br />
