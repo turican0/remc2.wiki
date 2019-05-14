@@ -6,7 +6,7 @@ regressions - game can not run at now - I must analyse whole start game and rewr
 Rewriting dword_0xA0_160 structure:<br />
 At now(14.05.2019) <br />
 18200 of 150000 lines<br />
-## --- rewriting second structure complete---<br />
+## --- rewriting dword_0xA4_164 structure complete---<br />
 Rewriting dword_0xA4_164 structure:<br />
 At now(13.05.2019) <br />
 150000 of 150000 lines<br />
