@@ -3,6 +3,9 @@
 <br /><br />
 regressions - game can not run at now - I must analyse whole start game and rewrite next structures<br />
 <br />
+## 0.40:<br />
+-tons code after arrays to structs rewriting fixed<br />
+-count bugs is similar as Release 0.25<br />
 ## --- rewriting dword_0xA0_160 structure complete---<br />
 Rewriting dword_0xA0_160 structure:<br />
 At now(15.05.2019) <br />
