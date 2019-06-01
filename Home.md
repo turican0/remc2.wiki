@@ -3,7 +3,6 @@
 <br /><br />
 regressions - game can not run at now - I must analyse whole start game and rewrite next structures<br />
 <br />
-## 0.40:<br />
 -tons code after arrays to structs rewriting fixed<br />
 -count bugs is similar as Release 0.25<br />
 ## --- rewriting dword_0xA0_160 structure complete---<br />
@@ -25,6 +24,14 @@ The transcript will last 1 weeks, and then I expect many regressions.<br />
 At now(21.4.2019) <br />
 114000 of 114000 lines substructs with 3d axis<br />
 and 114000 of 114000 lines of main structure rewriten.<br />
+## 0.41:<br />
+-again fixed first 7 frames<br />
+-similar bugs to revision 0.27<br />
+<br />
+## 0.40:<br />
+-tons code after arrays to structs rewriting fixed<br />
+-count bugs is similar as Release 0.25<br />
+<br />
 ## 0.39:<br />
 -HI-res fixed<br />
 -fixed carpet position in level menu<br />
