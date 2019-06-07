@@ -24,6 +24,9 @@ The transcript will last 1 weeks, and then I expect many regressions.<br />
 At now(21.4.2019) <br />
 114000 of 114000 lines substructs with 3d axis<br />
 and 114000 of 114000 lines of main structure rewriten.<br />
+## 0.42:<br />
+-state similar as revision 0.30<br />
+<br />
 ## 0.41:<br />
 -again fixed first 7 frames<br />
 -similar bugs to revision 0.27<br />
