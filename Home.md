@@ -1,7 +1,7 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
-## Fan video of BUG - mana on retreat :) ---<br />
+## Fan video of BUG - mana on run :) ---<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/190612-01.gif]]<br />
 <br />
 ## 0.42:<br />
