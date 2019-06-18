@@ -3,7 +3,7 @@
 <br /><br />
 ## 0.44:<br />
 -first level can play same as original(again)<br />
--now find how fix this bug:<br />
+-now find how fix of this bug:<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/190618-01.png]]<br />
 <br />
 ## 0.43:<br />
