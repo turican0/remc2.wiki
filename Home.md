@@ -1,6 +1,9 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
+## BUG - autocomplete game after load :) <br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2019-06-26%2019_53_10-Remake%20Magic%20Carpet%202.png]]<br />
+<br />
 ## 0.44:<br />
 -first level can play same as original(again)<br />
 -now find how fix of this bug:<br />
