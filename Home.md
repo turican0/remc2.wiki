@@ -1,6 +1,12 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
+## 0.45:<br />
+-fix many differents in dword_0xA4_164 structure<br />
+-fix many loading problem<br />
+-level two particly playable(with black enemy sorceler and drop game after meet with him)<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190702-01.gif]]<br />
+<br />
 ## BUG - autocomplete game after load :) <br />
 [[https://github.com/turican0/remc2/blob/wikiimg/2019-06-26%2019_53_10-Remake%20Magic%20Carpet%202.png]]<br />
 <br />
