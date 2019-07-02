@@ -4,7 +4,7 @@
 ## 0.45:<br />
 -fix many differents in dword_0xA4_164 structure<br />
 -fix many loading problem<br />
--level two particly playable(with black enemy sorceler and drop game after meet with him)<br />
+-level two particly playable(with black enemy sorceler name and drop game after meet with him)<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/190702-01.gif]]<br />
 <br />
 ## BUG - autocomplete game after load :) <br />
