@@ -1,6 +1,9 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
+Black name of enemy wizard fixed...<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190709-01.png]]<br />
+<br />
 I test ESRGAN neural network for upscale texture from 32x32 to 128x128 pixels in future(original textures on bottom and resized on top - used manga109 model)<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/test_texture_enlarge.png]]<br />
 <br />
