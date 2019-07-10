@@ -1,6 +1,9 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
+I test texture engine for use bigger textures...<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2019-07-10 19_18_24-Remake Magic Carpet 2.png]]<br />
+<br />
 Black name of enemy wizard fixed...<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/190709-01.png]]<br />
 <br />
