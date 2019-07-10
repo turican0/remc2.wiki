@@ -1,6 +1,9 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
+Experimental 128x128px textures works!! :) <br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190710-03.png]]<br />
+<br />
 Next test...<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/190710-2.gif]]<br />
 <br />
