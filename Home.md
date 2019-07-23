@@ -1,6 +1,8 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)
 <br /><br />
+regression fixed - this bug is in original game, too<br />
+when run game with "skipscreens" comand line variable, game menu is black<br />
 ## 0.47(included binary version):<br />
 -first two levels fixed, and playable as in original game<br />
 -128x128 textures, 640x480 and best graphics in default<br />
