@@ -277,3 +277,4 @@ of this original screen:<br />
 -repair some structures<br />
 -replace rnc utilites<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/2018-08-11%2016_51_18-C__prenos_remc2_Debug_remc2.exe.png|alt=ver0.01]]
+[Older news - versions 0 - 0.36](https://github.com/turican0/remc2/wiki/index36-0)
