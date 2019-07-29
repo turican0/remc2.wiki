@@ -1,5 +1,8 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+I started creating a small level editor integrated in REMC2 code. Now only for testing load level procedures. 
+In the future it may be used to spread the content of the game.<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2019-07-29%2017_59_42-Remake%20Magic%20Carpet%202.png]]<br />
 ## 0.48:<br />
 -fixed level 3<br />
 -fixed any problems with mouse positions(when spell select)<br />
