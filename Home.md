@@ -1,5 +1,7 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+Next update of editor. I rewrite it to kiss_sdl framework, run in separate window now.<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2019-08-02%2019_29_34-REMC2%20Editor.png]]<br />
 I update editor. Now you browse standart levels and change all terrain atributes.<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/2019-07-30%2017_29_35-Remake%20Magic%20Carpet%202.png]]<br />
 I started creating a small level editor integrated in REMC2 code. Now only for testing load level procedures. 
