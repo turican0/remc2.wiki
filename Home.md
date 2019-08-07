@@ -1,5 +1,7 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+Test next editor update...<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190807-01.gif]]<br />
 First test of cave level 4 - with interesting diamont roof bug <br />
 [[https://github.com/turican0/remc2/blob/wikiimg/190803-01.gif]]<br />
 Next update of editor. I rewrite it to kiss_sdl framework, run in separate window now.<br />
