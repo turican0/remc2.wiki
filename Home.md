@@ -1,5 +1,12 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+## 0.50:<br />
+-fixed levels 6 and 7<br />
+-fixed select spell type<br />
+-fixed any problems with loading level<br />
+-many next fixes
+[[https://github.com/turican0/remc2/blob/wikiimg/level6-map.png]]<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/level7-map.png]]<br />
 ## 0.49:<br />
 -fixed levels 4 and 5<br />
 -fixed any problems with castle destroying<br />
