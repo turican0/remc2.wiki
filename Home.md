@@ -1,5 +1,7 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+Fixed lighting feature:(this feature works only in some game versions of original)<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/190821-01.gif]]<br />
 Editor version 190819<br />
 -added better selection of entites<br />
 -added checkpoint tables<br />
