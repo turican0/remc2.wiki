@@ -1,5 +1,8 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+Level 9 and 10 fixed<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/level10.png]]<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/level9.png]]<br />
 Level 8 fixed<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/level8.png]]<br />
 Upscaling graphics finished, this is comparison of old and enhanced graphics:<br />
