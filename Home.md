@@ -52,6 +52,13 @@ Table of tests:<br>
     <td>?</td>
   </tr>
   <tr>
+    <td>Cutscene 1</td>
+    <td>?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td>Level 6</td>
     <td>?</td>
     <td>?</td>
@@ -85,6 +92,13 @@ Table of tests:<br>
     <td>?</td>
     <td>?</td>
     <td>?</td>
+  </tr>
+  <tr>
+    <td>Cutscene 2</td>
+    <td>?</td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Level 10</td>
@@ -122,6 +136,13 @@ Table of tests:<br>
     <td>?</td>
   </tr>
   <tr>
+    <td>Cutscene 3</td>
+    <td>?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td>Level 14</td>
     <td>?</td>
     <td>?</td>
@@ -144,6 +165,13 @@ Table of tests:<br>
   </tr>
   <tr>
     <td>Level 17</td>
+    <td>?</td>
+    <td>?</td>
+    <td>?</td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>Cutscene 4</td>
     <td>?</td>
     <td>?</td>
     <td>?</td>
@@ -211,6 +239,13 @@ Table of tests:<br>
     <td>?</td>
     <td>?</td>
     <td>?</td>
+  </tr>
+  <tr>
+    <td>Cutscene 5</td>
+    <td>?</td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Level 25</td>
