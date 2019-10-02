@@ -146,8 +146,8 @@ Table of tests:<br>
     <td>Level 14</td>
     <td>OK-191001</td>
     <td>OK-191002</td>
-    <td>?</td>
-    <td>?</td>
+    <td>OK-191002</td>
+    <td>OK-191002</td>
   </tr>
   <tr>
     <td>Level 15</td>
