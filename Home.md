@@ -157,7 +157,7 @@ Table of tests:<br>
     <td>?</td>
   </tr>
   <tr>
-    <td>Secret 16</td>
+    <td>Level 16</td>
     <td>?</td>
     <td>?</td>
     <td>?</td>
