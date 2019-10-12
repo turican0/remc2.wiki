@@ -172,10 +172,7 @@ Table of tests:<br>
   </tr>
   <tr>
     <td>Cutscene 4</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
+    <td>OK-191012</td>
   </tr>
   <tr>
     <td>Level 18</td>
