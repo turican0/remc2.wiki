@@ -183,10 +183,10 @@ Table of tests:<br>
   </tr>
   <tr>
     <td>Secret 4</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
+    <td>OK-191013</td>
+    <td>OK-191013</td>
+    <td>OK-191013</td>
+    <td>OK-191013</td>
   </tr>
   <tr>
     <td>Level 19</td>
