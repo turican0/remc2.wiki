@@ -226,13 +226,13 @@ Table of tests:<br>
   <tr>
     <td>Level 23</td>
     <td>OK-191104</td>
-    <td>?</td>
-    <td>?</td>
-    <td>?</td>
+    <td>OK-191106</td>
+    <td>OK-191106</td>
+    <td>OK-191106</td>
   </tr>  
   <tr>
     <td>Level 24</td>
-    <td>?</td>
+    <td>OK-191107</td>
     <td>?</td>
     <td>?</td>
     <td>?</td>
