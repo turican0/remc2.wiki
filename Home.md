@@ -239,7 +239,7 @@ Table of tests:<br>
   </tr>
   <tr>
     <td>Cutscene 5</td>
-    <td>?</td>
+    <td>OK-191116</td>
     <td></td>
     <td></td>
     <td></td>
