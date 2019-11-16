@@ -240,9 +240,6 @@ Table of tests:<br>
   <tr>
     <td>Cutscene 5</td>
     <td>OK-191116</td>
-    <td></td>
-    <td></td>
-    <td></td>
   </tr>
   <tr>
     <td>Level 25</td>
