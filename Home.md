@@ -244,8 +244,8 @@ Table of tests:<br>
   <tr>
     <td>Level 25</td>
     <td>OK-191117</td>
-    <td>?</td>
-    <td>?</td>
+    <td>OK-191118</td>
+    <td>OK-191118</td>
     <td>?</td>
   </tr>
 </table>
