@@ -1,5 +1,7 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+Playable beta will be ready soon :)<br />
+[[https://github.com/turican0/remc2/blob/wikiimg/2019-11-18%2022_24_13-Remake%20Magic%20Carpet%202.png]]<br />
 Table of tests:<br>
 <table style="width:100%">
 <tr>
@@ -246,7 +248,7 @@ Table of tests:<br>
     <td>OK-191117</td>
     <td>OK-191118</td>
     <td>OK-191118</td>
-    <td>?</td>
+    <td>OK-191118</td>
   </tr>
 </table>
 Level 9 and 10 fixed<br />
