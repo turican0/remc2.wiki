@@ -1,5 +1,9 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+Beta version 0.9 Published!<br />
+-game is full playable without big bugs(maybe :)<br />
+-added WIN32 Binary for testing<br />
+<br />
 Playable beta will be ready soon :)<br />
 [[https://github.com/turican0/remc2/blob/wikiimg/2019-11-18%2022_24_13-Remake%20Magic%20Carpet%202.png]]<br />
 Table of tests:<br>
