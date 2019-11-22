@@ -1,5 +1,11 @@
 # Reverse engineering of game Magic Carpet 2 from assembler to c/c++ language<br />
 [Short text about reverse engineering dos code](https://github.com/turican0/remc2/wiki/About-translate-code-from-assembler-to-C-C)<br /><br />
+Beta version 0.91 Published!<br />
+-added missing DLL<br />
+-added setting for game and video speed<br />
+-added script for GOG version game data extract<br />
+(bug - in first run game crash somebody)<br />
+<br />
 Beta version 0.9 Published!<br />
 -game is full playable without big bugs(maybe :)<br />
 -added WIN32 Binary for testing<br />
